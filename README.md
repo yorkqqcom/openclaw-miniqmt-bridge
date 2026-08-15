@@ -1,3 +1,5 @@
+
+
 # openclaw-miniqmt-bridge · v0.1.4
 
 [知乎专栏](https://www.zhihu.com/column/c_2051647988053943380) — 产品介绍、使用教程与更新说明
@@ -132,10 +134,11 @@
 ### 方式 A — 推荐（安全主路径）
 
 1. 从 Release 下载 `install.ps1`、`openclaw-miniqmt-bridge-0.1.4-wheels.zip`、`SHA256SUMS`。
-2. 校验 zip 的 SHA-256（与 `SHA256SUMS` 中对应行一致）：
+2. 校验 zip 与 `install.ps1` 的 SHA-256（与 `SHA256SUMS` 中对应行一致）：
 
    ```powershell
    Get-FileHash -Algorithm SHA256 .\openclaw-miniqmt-bridge-0.1.4-wheels.zip
+   Get-FileHash -Algorithm SHA256 .\install.ps1
    ```
 
 3. 在同一目录执行（将 `ExpectedSha256` 换成 `SHA256SUMS` 中的 64 位小写 hex）：
